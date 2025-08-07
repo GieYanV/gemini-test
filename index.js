@@ -3,7 +3,7 @@
 //console.log(`Hello Node.js v${process.versions.node}!`);
 
 const { GoogleGenerativeAI } = require('@google/generative-ai');
-const API_KEY = 'YOUR_API_KEY';
+const API_KEY = 'GEMINI_API_KEY';
 
 async function singleRequest() {
   const genAI = new GoogleGenerativeAI(process.env.API_KEY);
